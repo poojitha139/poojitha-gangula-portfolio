@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PG Monogram">
+  <rect width="64" height="64" rx="16" fill="#141619"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="#2348F5" stroke-width="2" stroke-opacity="0.7"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#F7F5F0" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-style="italic" font-weight="600" letter-spacing="-1">PG</text>
+</svg>
