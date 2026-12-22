@@ -14,11 +14,6 @@ Open [`profile-data.js`](./profile-data.js) and update:
 4. **`identity.showPhone`** — Currently `false` to protect your phone number from public scraping. Set to `true` if you want it displayed.
 5. **Project links** — Add `repoUrl` and `liveUrl` inside each item in `projects`.
 
-## Free Hosting Options (2–3 Minutes)
-
-- **GitHub Pages:** Push this folder to a repo named `<username>.github.io`, enable Pages in **Settings → Pages**.
-- **Netlify Drop:** Drag the entire folder onto https://app.netlify.com/drop for an instant HTTPS link.
-- **Vercel:** Connect the GitHub repository and deploy as a static site (no build command needed).
 
 ## Included Assets
 
